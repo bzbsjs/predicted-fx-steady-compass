@@ -1,0 +1,28 @@
+{
+  "handle": "steady-compass-fx-9zn9",
+  "order": {
+    "client_order_id": "mf1:ii7qo5vzfqt45wvnqwqiypr7ls4wqm2ahpdx32av",
+    "symbol": "EUR-USD.KRAKEN",
+    "asset_class": "fx",
+    "side": "buy",
+    "qty": "100",
+    "type": "limit",
+    "limit_price": "0.5",
+    "time_in_force": "gtc",
+    "extended_hours": false
+  },
+  "receipt": {
+    "agent_id": "agt_gnz2zi3o6ynnhqlpqzueiltwn4",
+    "body_hash": "b1815e70f9b2424ddc13392a1f54aa8b627bff4e06d4461841c3463b8957a706",
+    "client_order_id": "mf1:ii7qo5vzfqt45wvnqwqiypr7ls4wqm2ahpdx32av",
+    "commitment": "496e11ddb56f749e53d3d0e282cd1b10c2777a6ca33dd922eceb0e5458046c94",
+    "event_seq": 6793396,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_rbiygthoi5gsq6r6qogjoxynoe",
+    "seq": 1,
+    "server_time": "2026-12-29T16:19:46.900096Z",
+    "signature": "qHJt/YC3KoLXOERaQXP/sqiR64tmBw6zOW4cmJZJ1k/vYy0oVZIrpZXzuQEXShwfoCpPL/Sr/stEYJlngXVcDg==",
+    "version": 1
+  }
+}
